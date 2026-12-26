@@ -1,0 +1,15 @@
+programa 
+{
+	funcao inicio()
+	{
+	real C,F
+	
+	escreva("Digite sua temperatura em celsius: ")
+	leia(C)
+	
+	F= C * 1.8 + 32
+	
+	escreva("sua temperatura em fahrenheit é: ", F)
+	
+	}
+}

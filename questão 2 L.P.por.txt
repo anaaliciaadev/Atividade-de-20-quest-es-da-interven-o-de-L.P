@@ -1,0 +1,18 @@
+programa 
+{
+	funcao inicio()
+	{
+	inteiro base, altura, area
+	
+	escreva("digite o valor da base: ")
+	leia(base)
+	
+	escreva("digite o valor da altura: ")
+	leia(altura)
+	
+	area= base * altura
+	
+	escreva("O valor da area é: ", area)
+	}
+	
+}
